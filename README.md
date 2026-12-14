@@ -7,7 +7,7 @@ The project currently has two layers:
 - **Global pitch-preserving fast-forward** for ×2 / ×3 / ×4 using SoundTouch 2.4.1.
 - **Pokémon-specific BGM timing** for one strictly whitelisted Pokémon White FR revision, allowing the game to run at ×2 while background music remains at approximately ×1 real-time speed.
 
-This repository contains the Android/frontend integration. The modified melonDS core is kept in the private submodule [`melonDS-core-fastforward-audio`](https://github.com/Proginji2000/melonDS-core-fastforward-audio).
+This repository contains the Android/frontend integration. The modified melonDS core is kept in the public submodule [`melonDS-core-fastforward-audio`](https://github.com/Proginji2000/melonDS-core-fastforward-audio).
 
 ## Current status
 

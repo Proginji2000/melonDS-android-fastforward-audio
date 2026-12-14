@@ -3,6 +3,8 @@ name: Fork Play Store Release placeholder
 on:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   notice:
     runs-on: ubuntu-latest
