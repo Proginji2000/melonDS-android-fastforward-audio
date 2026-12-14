@@ -40,6 +40,8 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+        with:
+          packages: platform-tools
 
       - name: Install Android SDK components
         run: |
@@ -50,7 +52,7 @@ jobs:
             "ndk;28.0.13004108" \
             "cmake;3.22.1"
 
-      - name: Verify private core checkout
+      - name: Verify pinned core checkout
         run: |
           EXPECTED_CORE=$(git rev-parse HEAD:melonDS-android-lib)
           ACTUAL_CORE=$(git -C melonDS-android-lib rev-parse HEAD)
